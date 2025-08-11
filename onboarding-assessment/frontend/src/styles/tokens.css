@@ -1,0 +1,8 @@
+:root {
+  /* Map to Tailwind tokens as needed; update to match Figma */
+  --color-primary: 59 130 246; /* #3B82F6 */
+  --color-secondary: 17 24 39; /* #111827 */
+  --color-muted: 107 114 128; /* #6B7280 */
+  --color-surface: 249 250 251; /* #F9FAFB */
+  --color-border: 229 231 235; /* #E5E7EB */
+}
